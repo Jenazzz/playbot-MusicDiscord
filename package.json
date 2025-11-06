@@ -1,0 +1,22 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0",
+  "description": "Discord Music for Wa$",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "author": "Rect",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@discordjs/voice": "^0.17.0",
+    "@distube/ytdl-core": "^4.13.5",
+    "ffmpeg-static": "^5.2.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
